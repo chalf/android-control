@@ -28,3 +28,8 @@ target/
 hmdm-docker/volumes/
 volumes/
 hmdm-docker/.env
+
+# Backups
+backup_vps/
+*.sql
+*.tar.gz
